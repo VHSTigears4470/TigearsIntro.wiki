@@ -9,6 +9,6 @@
     + [Synchronizing with Remote Repositories](#synchronizing-with-remote-repositories)
     + [Branching](#branching)
     + [Merging](#merging)
-    + [Conclusion and More Resources]
+    + [Conclusion and More Resources](#conclusion-and-more-resources)
 [Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java) <br/><br/>
 [WPILib and FRC Programming](https://github.com/Tigears4470/TigearsIntro/wiki/WPILib)
