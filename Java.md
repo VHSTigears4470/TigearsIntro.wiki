@@ -12,7 +12,7 @@ If yes, then congrats, here have cookies 🍪 🍪 🍪 🍪 🍪 🍪 🍪
 
 ## Checklist Of Knowledge (✨O - O✨)
 By now you should know the following
-* What are variables (both primitive and objects)
+* Variables (both primitive and objects)
 * if - else statements (knowing when and how to use them)
 * loops (for loops, while loops, etc)
 * lists and traversing them
@@ -29,5 +29,13 @@ But its time for some test :D
 Actually its more like benchmark mini-projects to see how well you can code and debug problems - something that is essential to programming! So let's start!
 
 ### Project 1: ToDo List
+Premise: Create a ToDo List with [ArrayLists](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). The main purpose of this project is to read documentation, specifically the Array List class. Overall, the class should 
+* initialize an empty string on creation
+* When given a string, add it to a ToDo List
+* Have a skip function that move the first ToDo Item to the last
+* Remove the top thing from the ToDo List
+* Prints all the todo list
+
 ### Project 2: Fake Robot
+
 ### Project 3: Dictionary
