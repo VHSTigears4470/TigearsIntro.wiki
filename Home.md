@@ -1,4 +1,4 @@
-# Welcome to the Tigears resource wiki! <br/>
+# Welcome to the Tigears resource wiki!
 
 ## What is this for?
 This wiki is dedicated to this teaching basic programming concepts and FRC programming to anyone.
