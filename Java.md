@@ -23,7 +23,7 @@ By now you should know the following
 ## Missions!
 So what now? 
 
-Well if you want some "fun" coding problems to do you can go [coding bat](https://codingbat.com/java) which if you go to AP CSA, you will do so probably login in on a personal account to save yourself some problem.
+Well if you want some "fun" coding problems to do you can go [Coding Bat](https://codingbat.com/java) which if you go to AP CSA, you will do so probably login in on a personal account to save yourself some problem.
 
 But its time for some test :D
 Actually its more like benchmark mini-projects to see how well you can code and debug problems - something that is essential to programming! So let's start!
