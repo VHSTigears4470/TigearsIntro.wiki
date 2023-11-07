@@ -11,7 +11,7 @@ Visual Studio Code (VS Code) already has a very convenient Git control extension
 ## (Alternative) Setting up GitHub Desktop
 Assuming you are using GitHub to host your repositories, an alternative to VS Code's built in source control is **GitHub Desktop**.
 
-### For Windows Users
+<ins>**For Windows Users**</ins>
 
 1. **Download GitHub Desktop:** Go to the [GitHub Desktop download page](https://desktop.github.com/) and click the "Download for Windows" button.
 
@@ -19,7 +19,7 @@ Assuming you are using GitHub to host your repositories, an alternative to VS Co
 
 3. **Login to Your GitHub Account:** After installation, open GitHub Desktop and sign in with your GitHub account credentials.
 
-### For macOS Users
+<ins>**For macOS Users**</ins>
 
 1. **Download GitHub Desktop:** Visit the [GitHub Desktop download page](https://desktop.github.com/) and click the "Download for macOS" button.
 
