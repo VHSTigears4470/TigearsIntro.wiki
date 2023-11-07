@@ -12,7 +12,5 @@
   + [Merging](#merging)
   + [Conclusion and More Resources](#conclusion-and-more-resources)
 
-<br/>
-[Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java)
-<br/>
+[Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java)<br/>
 [WPILib and FRC Programming](https://github.com/Tigears4470/TigearsIntro/wiki/WPILib)
