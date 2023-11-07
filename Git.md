@@ -66,9 +66,79 @@ git commit -m "A descriptive commit message"
 
 #### VS Code
 1. Open the **'Source Control**' tab on the left.
-2a. To stage a specific file, click the + icon next to it.
-2b. To stage all changes, click the + icon at the top of the Changes list.
+2. Staging
+    1. To stage a specific file, click the + icon next to it.
+    2. To stage all changes, click the + icon at the top of the Changes list.
 3. Type your commit message in the message box. Try to be specific/detailed about what you changed
 4. Click the **'checkmark/commit'** button at the top to commit.
+
+### Synchronizing with Remote Repositories
+After saving your changes, in order to enable others to view them, you need to sync then with the cloud in a **repository**. Here's how you perform basic interactions with remote repositories.
+
+#### Syntax
+```
+ Fetch changes from the remote repository
+git fetch origin
+
+# Pull changes from the remote repository into your current branch
+git pull origin main
+
+# Push your commits to the remote repository
+git push origin main
+```
+
+#### VS Code
+1. Open the **'Source Control**' tab on the left.
+2. Click the refresh button to fetch from the repository
+3. Click the **'...'** button for more actions
+4. Select **'Pull'** to update from the remote or **'Push'** to upload local commits
+
+### Branching
+Branches are used to develop features that are isolated from each other. Later, branches can be **merged**, preventing conflicts.
+
+#### Git Syntax
+```
+# Create a new branch
+git branch <branch-name>
+
+# Switch to the new branch
+git checkout <branch-name>
+```
+
+#### VS Code
+<ins>**Create Branch**</ins>
+1. Open the **'Source Control**' tab on the left.
+2. Click the **'...'** button for more actions
+3. Hover **Branch** and select **Create Branch**
+4. Enter a name and click enter
+
+<ins>**Checkout a Branch**</ins>
+1. Open the **'Source Control**' tab on the left.
+2. Click the **'...'** button for more actions
+3. Click **Checkout To...** and select desired branch
+
+### Merging
+Merging combines the changes from one branch into another.
+
+#### Git Syntax
+```
+# Make sure you have checked-out the branch you want to merge changes into
+# Merge changes from <branch-name> into the current branch
+git merge <branch-name>
+```
+
+#### VS Code
+1. Ensure you have checked out the branch you want to merge changes into.
+2. Click the **'...'** button for more actions
+3. Hover **Branch** and select **Merge Branch**
+4. Select the branch you want to merge from from the list.
+5. Resolve potential merge conflicts using the built in editor
+    - Select which branch you want to take code from
+
+### Conclusion and More Resources
+Well that's it, you now know basic git! If you want to know more or get a more practical idea of what each of the commands do, then check out this cool [interactive git website](https://learngitbranching.js.org).
+
+
+
 
 
