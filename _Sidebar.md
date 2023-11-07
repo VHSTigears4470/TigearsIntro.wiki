@@ -1,5 +1,6 @@
 ## Contents
-[Home](https://github.com/Tigears4470/TigearsIntro/wiki) <br/><br/>
+[Home](https://github.com/Tigears4470/TigearsIntro/wiki) 
+<br/>
 [Git and Version Control](https://github.com/Tigears4470/TigearsIntro/wiki/Git)<br/>
   * [Setting Up the Visual Studio Code Git Extension](#setting-up-the-visual-studio-code-git-extension)
   * [(Alternative) Setting up GitHub Desktop](#-alternative--setting-up-github-desktop)
@@ -10,5 +11,7 @@
     + [Branching](#branching)
     + [Merging](#merging)
     + [Conclusion and More Resources](#conclusion-and-more-resources)
-[Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java) <br/><br/>
+<br/>
+[Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java)
+<br/>
 [WPILib and FRC Programming](https://github.com/Tigears4470/TigearsIntro/wiki/WPILib)
