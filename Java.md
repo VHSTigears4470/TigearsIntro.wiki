@@ -26,7 +26,8 @@ So what now?
 Well if you want some "fun" coding problems to do you can go [Coding Bat](https://codingbat.com/java) which if you go to AP CSA, you will do so probably login in on a personal account to save yourself some problem.
 
 But its time for some test :D
-Actually its more like benchmark mini-projects to see how well you can code and debug problems - something that is essential to programming! So let's start!
+Actually its more like benchmark mini-projects. These three "tests" are to see how well you can code and debug problems - something that is essential to programming! 
+So let's start! 
 
 ### Project 1: ToDo List
 Premise: Create a ToDo List with [ArrayLists](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). The main purpose of this project is to read documentation (and search the answer on google cough cough), specifically the Array List class. Overall, the class should 
@@ -73,6 +74,11 @@ Buy Groceries
 Eat People /s
 Catch Leaves
 ```
-### Project 2: Fake Robot
+### Project 2: Mock Robot
+
+_This isn’t a practical problem but it will be useful down the line for FRC!_
+🙂
+
+Premise: Have two classes, one for the robot and another that
 
 ### Project 3: Dictionary
