@@ -1,4 +1,3 @@
-# Git and Version Control Tutorial
 Welcome to the Git and Version Control Tutorial. This guide will take you through a series of steps to familiarize you with the basic Git operations you will need to manage your projects, from setting up the Visual Studio Code Git extension/GitHub Desktop.
 
 ## Setting Up the Visual Studio Code Git Extension
