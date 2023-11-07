@@ -10,7 +10,7 @@ If you need an editor, try using either use [Replit](https://replit.com/~) (an o
 Have you watched the video?
 If yes, then congrats, here have cookies 🍪 🍪 🍪 🍪 🍪 🍪 🍪
 
-## Checklist Of Knowledge (✨ O - O ✨)
+## Checklist Of Knowledge (✨O - O✨)
 By now you should know the following
 * What are variables (both primitive and objects)
 * if - else statements (knowing when and how to use them)
