@@ -3,7 +3,7 @@ Hello there!
 FRC has two supported language, Java and C++, there is python but it is not official.
 Anyways, we use Java since it is the #1 used language in FRC, meaning that there will be lots of support which is good since the FRC community is a really nice place.
 
-##Beginner Videos
+## Beginner Videos
 For the people who just started java and have not done AP CSA, please watch [this playlist](https://www.youtube.com/playlist?list=PLmpmyPywZ443PFI8YF3ZMmoEcRfxXckdH) to about video 47, which is about casting an object. A
 If you need an editor, try using either use [Replit](https://replit.com/~) (an online coding website) or [BlueJ](https://www.bluej.org/) (a beginner friendly java coding software)
 
