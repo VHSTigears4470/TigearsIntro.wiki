@@ -10,10 +10,13 @@ Have you watched the video?
 If yes, then congrats, here have cookies 🍪 🍪 🍪 🍪 🍪 🍪 🍪
 
 By now you should know the following
-* objects, Strings and primitive variables
-* if statements
-* lists
-* loops
+* What are variables (both primitive and objects)
+* if - else statements (knowing when and how to use them)
+* loops (for loops, while loops, etc)
+* lists and traversing them
+* reading libraries (ex: try looking at the [Math](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) library from java)
+* Making methods/functions (overloading) and objects (inheritance and extends)
+* "this" and "final" keyword
 
 So what now? 
 
