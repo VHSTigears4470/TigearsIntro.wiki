@@ -29,7 +29,7 @@ But its time for some test :D
 Actually its more like benchmark mini-projects to see how well you can code and debug problems - something that is essential to programming! So let's start!
 
 ### Project 1: ToDo List
-Premise: Create a ToDo List with [ArrayLists](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). The main purpose of this project is to read documentation, specifically the Array List class. Overall, the class should 
+Premise: Create a ToDo List with [ArrayLists](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). The main purpose of this project is to read documentation (and search the answer on google cough cough), specifically the Array List class. Overall, the class should 
 * initialize an empty string on creation
 * When given a string, add it to a ToDo List
 * Have a skip function that move the first ToDo Item to the last
