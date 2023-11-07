@@ -6,7 +6,7 @@
 * [(Alternative) Setting up GitHub Desktop](#-alternative--setting-up-github-desktop)
 * [Basic Git](#basic-git)
   + [Starting a new repository](#starting-a-new-repository)
-  + [Saving Changes: The Commit](#saving-changes--the-commit)
+  + [Saving Changes: The Commit](#saving-changes-the-commit)
   + [Synchronizing with Remote Repositories](#synchronizing-with-remote-repositories)
   + [Branching](#branching)
   + [Merging](#merging)
