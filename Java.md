@@ -79,6 +79,11 @@ Catch Leaves
 _This isn’t a practical problem but it will be useful down the line for FRC!_
 🙂
 
-Premise: Have two classes, one for the robot and another that
-
+Premise: Have two classes, one for the robot and another that does makes the robot do something <- we'll call this a command
+So the robot class should have
+* A constructor that sets the x and y position (they should be ints and an array)
+* A getter and setter method for both the x and y variables
+* A print statement that prints "(x, y)" for the robot
+Meanwhile the command class should
+* A constructor that takes the 
 ### Project 3: Dictionary
