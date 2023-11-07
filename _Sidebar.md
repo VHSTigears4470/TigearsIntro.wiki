@@ -1,6 +1,6 @@
 ## Contents
 [Home](https://github.com/Tigears4470/TigearsIntro/wiki) <br/><br/>
-[Git and Version Control](https://github.com/Tigears4470/TigearsIntro/wiki/Git) <br/><br/>
+[Git and Version Control](https://github.com/Tigears4470/TigearsIntro/wiki/Git)<br/>
   * [Setting Up the Visual Studio Code Git Extension](#setting-up-the-visual-studio-code-git-extension)
   * [(Alternative) Setting up GitHub Desktop](#-alternative--setting-up-github-desktop)
   * [Basic Git](#basic-git)
