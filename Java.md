@@ -31,11 +31,12 @@ So let's start!
 
 ### Project 1: ToDo List
 Premise: Create a ToDo List with [ArrayLists](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html). The main purpose of this project is to read documentation (and search the answer on google cough cough), specifically the Array List class. Overall, the class should 
-* initialize an empty string on creation
-* When given a string, add it to a ToDo List
-* Have a skip function that move the first ToDo Item to the last
-* Remove the top thing from the ToDo List
-* Prints all the todo list
+* Have it's name as "ToDoClass"
+* Initialize an empty string on creation
+* Have a function called "add" which takes in a string, and appends it to the ToDo List
+* Have a function called "skip" that move the first ToDo Item to the last
+* Have a function called "removeTop" that removes the first thing from the ToDo List
+* Have a function called "printToDo" that prints all the entire todo list
 
 Here is the driver for This Code
 ```
@@ -79,11 +80,50 @@ Catch Leaves
 _This isn’t a practical problem but it will be useful down the line for FRC!_
 🙂
 
-Premise: Have two classes, one for the robot and another that does makes the robot do something <- we'll call this a command
-So the robot class should have
+Premise: We'll create two classes: one for the robot's wheels <- we'll call this a subsystem, and another class that uses a subsystem to do something <- we'll call this a command
+So the robot's wheel class should have
+* The name of the class as "Wheel"
 * A constructor that sets the x and y position (they should be ints and an array)
 * A getter and setter method for both the x and y variables
-* A print statement that prints "(x, y)" for the robot
-Meanwhile the command class should
-* A constructor that takes the 
+* A function called "toString" that prints "(x, y)" for the robot
+
+Meanwhile the command class should have
+* The name of the class as "MoveAmount"
+* A constructor that takes in a "Wheel" object and two ints, one for how much to move in the x-axis, and another for the y-axis, and stores them in private variables
+* A function called "run" that accesses wheel object the class has stored from the constructor, and moves it by the x and y amount passed through the constructor
+
+Here is the driver code:
+```
+public class Main{
+	public static void main(String[] args){
+		Wheel robotBase = new Wheel(0, 0);
+		MoveAmount moveDiag = new MoveAmount(robotBase, 1, 1);
+		MoveAmount moveForward = new MoveAmount(robotBase, 1, 0);
+		MoveAmount moveLeft = new MoveAmount(robotBase, 0, -1);
+		System.out.println("(" + robotBase.getX() + ", " + robotBase.getY() + ")");
+		robotBase.toString();
+		moveDiag.run();
+		System.out.println("(" + robotBase.getX() + ", " + robotBase.getY() + ")");
+		robotBase.toString();
+		moveForward.run();
+		moveForward.run();
+		robotBase.toString();
+		moveLeft.run();	
+		moveLeft.run();
+		robotBase.toString();
+	}
+}
+```
+
+Here is the expected result:
+```
+(0, 0)
+(0, 0)
+(1, 1)
+(1, 1)
+(3, 1)
+(3, -1)
+```
+
 ### Project 3: Dictionary
+Premise: Create a dictionary class 
