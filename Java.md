@@ -133,10 +133,11 @@ In this class, you will need the following functions:
   * The dictionary should have String names and definitions
 * A constructor that takes in a dictionary class and makes a copy without refrencing the original dictionary (aka change to one dictionary does not affect the other dictionary)
 * A function named "add" that takes in a name and a definition and adds it to the dictionary
-* A function named "find" that takes in a name and returns a definition. Returns "No Definition Found" if no matching name.
+* A function named "find" that takes in a name and returns a definition. Returns "No Definition Found" if no matching name
+* A function named "remove" that takes in a name and removes the name and associated definition
 * A function called "getDicitonary" that returns the dictionary itself
 * A function called "toString" that returns the entire dictionary as a string, each term and definition on a new line and goes in the format: "term : definition"
-* You can use any libraries and create your own methods/functions to get the previous functions done.
+* You can use any libraries and create your own methods/functions to get the previous functions done
 
 Here is the driver code:
 ```
@@ -149,12 +150,16 @@ public class Main{
 	appleDictionary.add("Fuji Apples", "They taste good");
 	fruitDictionary.add("Bananas", "Minions");
 	fruitDictionary.add("Tomatoes", "Apparently they're fruits");
+	fruitDictionary.add("Corn", "Are they a fruit?");
 	System.out.println("Apple Dictionary:");
 	System.out.println(appleDictionary.toString());
 	System.out.println("\nFruit Dictionary:");
 	System.out.println(fruitDictionary.toString());
 	System.out.print("\nBanana is: ");
 	System.out.println(fruitDictionary.get("Banana"));
+	System.out.print("\nCorn is: ");
+	System.out.println(fruitDictionary.get("Corn"));
+	fruitDictionary.remove("Corn");
 	System.out.print("\nCorn is: ");
 	System.out.println(fruitDictionary.get("Corn"));
 }
@@ -170,8 +175,11 @@ Fuji Apples : They taste good
 Fruit Dictionary:
 Bananas : Minions
 Tomatoes : Apparently they're fruits
+Corn : Are they a fruit?
 
 Banana is: Minions
 
-Corn is: No Definition found
+Corn is: Are they a fruit?
+
+Corn is: No Definition Found
 ```
