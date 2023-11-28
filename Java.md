@@ -183,3 +183,6 @@ Corn is: Are they a fruit?
 
 Corn is: No Definition Found
 ```
+
+## Aftermath
+Wow congrats, you finished everything! You should now be prepared to code in java for our robot. But don't worry, we won't just throw you in without any guidance, head over to the page about FRC to continue your journey. Good luck and best of programming!
