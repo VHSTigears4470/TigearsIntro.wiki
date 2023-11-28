@@ -126,4 +126,52 @@ Here is the expected result:
 ```
 
 ### Project 3: Dictionary
-Premise: Create a dictionary class 
+Premise: Create a dictionary class named "Dictionary" that acts like a personal dictionary
+In this class, you will need the following functions:
+* A constructor that creates an empty dictionary
+  * The dictionary can use be created in anyway. Personally, I would recommend Maps or ArrayLists
+  * The dictionary should have String names and definitions
+* A constructor that takes in a dictionary class and makes a copy without refrencing the original dictionary (aka change to one dictionary does not affect the other dictionary)
+* A function named "add" that takes in a name and a definition and adds it to the dictionary
+* A function named "find" that takes in a name and returns a definition. Returns "No Definition Found" if no matching name.
+* A function called "getDicitonary" that returns the dictionary itself
+* A function called "toString" that returns the entire dictionary as a string, each term and definition on a new line and goes in the format: "term : definition"
+* You can use any libraries and create your own methods/functions to get the previous functions done.
+
+Here is the driver code:
+```
+public class Main{
+	Dictionary appleDictionary = new Dictionary();
+	Dictionary fruitDictionary;
+	appleDictionary.add("Green Apples", "They're green :D");
+	appleDictionary.add("Grammy Apples", "Hi Grandma!");
+	fruitDictionary = new Dictionary(appleDictionary.getDictionary());
+	appleDictionary.add("Fuji Apples", "They taste good");
+	fruitDictionary.add("Banana", "Minions");
+	fruitDictionary.add("Tomatoes", "Apparently they're fruits");
+	System.out.println("Apple Dictionary:");
+	System.out.println(appleDictionary.toString());
+	System.out.println("\nFruit Dictionary:");
+	System.out.println(fruitDictionary.toString());
+	System.out.print("\nBanana is: ");
+	System.out.println(fruitDictionary.get("Banana"));
+	System.out.print("\nCorn is: ");
+	System.out.println(fruitDictionary.get("Corn"));
+}
+```
+
+Here are the expected results:
+```
+Apple Dictionary:
+Green Apples : They're green :D
+Grammy Apples : Hi Grandma!
+Fuji Apples : They taste good
+
+Fruit Dictionary:
+Banana : Minions
+Tomatoes : Apparently they're fruits
+
+Banana is: Minions
+
+Corn is: No Definition found
+```
