@@ -147,7 +147,7 @@ public class Main{
 	appleDictionary.add("Grammy Apples", "Hi Grandma!");
 	fruitDictionary = new Dictionary(appleDictionary.getDictionary());
 	appleDictionary.add("Fuji Apples", "They taste good");
-	fruitDictionary.add("Banana", "Minions");
+	fruitDictionary.add("Bananas", "Minions");
 	fruitDictionary.add("Tomatoes", "Apparently they're fruits");
 	System.out.println("Apple Dictionary:");
 	System.out.println(appleDictionary.toString());
@@ -168,7 +168,7 @@ Grammy Apples : Hi Grandma!
 Fuji Apples : They taste good
 
 Fruit Dictionary:
-Banana : Minions
+Bananas : Minions
 Tomatoes : Apparently they're fruits
 
 Banana is: Minions
