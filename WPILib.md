@@ -36,3 +36,26 @@ The reason why we put it in a class specifically for constants rather than the c
 * Quick and Easy to change values
 * Easy to Read Code
 * Can be accessed by any class, not just one (this kinda ties into the first point)
+
+## Other headers TEMP
+## Encoders
+Encoders offer precise measurements of motor rotations. These devices attach to the motor's shaft and count the number of times the shaft completes a full rotation. 
+
+Encoders have a set 'ticks per rotation,' indicating how many ticks are recorded from one full rotation of the motor. By tracking the number of ticks and the rate of change of ticks, we can calculate how far or how fast a component, like a wheel or arm, has moved.
+
+However, we often don't want the number of ticks, but number of rotations or distance traveled. To calculate these, we make use of a conversion factor:
+
+For example, a drive train:
+```
+    double factor = 2 * Math.PI * Constants.K_WHEEL_RADIUS_INCH / Constants.K_DRIVETRAIN_GEAR_RATIO;
+```
+
+Disregarding drive train gear ratio for a second, by multiplying by the circumference, we convert one rotation into the distance that would be traveled by the wheel in one rotation. 
+
+Here, gear ratio represents how many times the motor must spin for one output rotation (x : 1). Therefore, by dividing by this ratio, we set the encoder to reflect the distance traveled by the output of the gear ratio.
+
+Due to its nature, this conversion works in a similar way for a rack and pinion:
+```
+encoder.setPositionConversionFactor(2 * K_ExtSub.gearRadius * Math.PI / K_ExtSub.gearRatio); 
+```
+
