@@ -59,3 +59,9 @@ Due to its nature, this conversion works in a similar way for a rack and pinion:
 encoder.setPositionConversionFactor(2 * K_ExtSub.gearRadius * Math.PI / K_ExtSub.gearRatio); 
 ```
 
+## Limit Switches
+Limit Switches are physical devices that can be added to the robot. They are basically buttons that can be read from to tell if they're pressed or not. That simple! 
+Despite their simplicity, these little devices are very helpful. 
+Some examples are :
+* using a limit switch to calibrate the robot on start
+* to prevent a motor from moving too far and potentially breaking the motor/part/robot
