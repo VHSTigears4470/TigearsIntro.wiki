@@ -60,8 +60,12 @@ encoder.setPositionConversionFactor(2 * K_ExtSub.gearRadius * Math.PI / K_ExtSub
 ```
 
 ## Limit Switches
-Limit Switches are physical devices that can be added to the robot. They are basically buttons that can be read from to tell if they're pressed or not. That simple! 
+Limit Switches are physical devices that can be added to the robot. They are basically buttons that can are used to tell if its pressed or not. That simple! 
 Despite their simplicity, these little devices are very helpful. 
-Some examples are :
+Some examples for their uses are :
 * using a limit switch to calibrate the robot on start
 * to prevent a motor from moving too far and potentially breaking the motor/part/robot
+
+To code them, use the frc class, [DigitalInput](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/DigitalInput.html)
+
+If you want an example, look [here](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/DigitalInput.html)
