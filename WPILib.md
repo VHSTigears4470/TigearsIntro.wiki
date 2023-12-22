@@ -69,3 +69,9 @@ Some examples for their uses are :
 To code them, use the frc class, [DigitalInput](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/DigitalInput.html)
 
 If you want an example, look [here](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/DigitalInput.html)
+
+## PID
+
+## Using Multiple Commands
+
+## Smart Dashboard
