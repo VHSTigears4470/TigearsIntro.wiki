@@ -25,8 +25,8 @@ If you look at the classes, they all require a **` PneumaticsModuleType `**, thi
 **Initializing Objects**
 
 ```
-compressor = new Compressor(0, PneumaticsModuleType.CTREPCM);
-doubleSolenoid = new DoubleSolenoid(0,  PneumaticsModuleType.CTREPCM, 0, 1);
+compressor = new Compressor(0, PneumaticsModuleType.CTREPCM); // Parameters are PCM module and PCM Type
+doubleSolenoid = new DoubleSolenoid(0,  PneumaticsModuleType.CTREPCM, 0, 1); // Parameters are PCM module, PCM Type, Forward Channel, Reverse Channel
 ```
 
 **Moving Pistons**
