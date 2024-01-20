@@ -1,7 +1,7 @@
 # Pneumatic
 
-Pneumatic are basically airpowered motors (insert Aang)
-They have multiple components that make them work. The main ones that we need to know (at least for programmers) are: Compressors, Air Tanks, Solenoids, Double Solenoids, Pistons/Cylinders, and Pneumatic Control Hub.
+Pneumatic are basically airpowered motors (insert a picture of Aang).
+They have multiple components that make them work. The main ones that we need to know (at least for programmers) are: Compressors, Air Tanks, Solenoids, Double Solenoids, Pistons/Cylinders, and PCM (Pneumatic Control Hub).
 
 Let's get started from step 1.
 Compressors is a device on the board that takes in air and pressurizes the air tanks. There is a pressure reader between the air tank and the compressor that automatically turns off the compressor at a certain pressure. That pressure is 120 PSI. Code-wise, we do not need a compressor object for it to turn on, only if we wanna change the default settings or get the current pressure.
@@ -17,6 +17,6 @@ The difference is that a double solenoid only needs to run once to keep the curr
 According to internet rumors, pneumatic are much easier to code than motors.
 The classes we need for are all in WPILib and these are **` Compressor `** (look at the first note), **` Solenoid `**, and **` DoubleSolenoid `**.
 
-If you look at the classes, they all require a **` PneumaticsModuleType `**. This is our Pneumatic Control Hub. FRC only supports REV and CTRE control hubs. These hubs are plugged into the roboRio.
+If you look at the classes, they all require a **` PneumaticsModuleType `**, this is our PCM. FRC only supports REV and CTRE control hubs. These hubs are plugged into the roboRio.
 
 **`   NOTE: Even though the classes have their "int module" parameter defaulted to 0, just put it in for clarity.   `**
