@@ -43,3 +43,8 @@ SmartDashboard.putBoolean("Pressure Status", compressor.getPressureSwitchValue()
 SmartDashboard.putNumber("Pressure Current Drawn", compressor.getCurrent());
 SmartDashboard.putString("Double Solenoid Status", doubleSolenoid.get());
 ```
+
+## Potential Problems
+Sometimes the PCM will have problems and create Sticky Faults. 
+The PCM will let you know what the error is via the on-board lights. Search online for what the lights mean since these depends on the PCMs.
+These need to be cleared and can be done via code or the client hardware (Rev Client or Phoenix Turner).
