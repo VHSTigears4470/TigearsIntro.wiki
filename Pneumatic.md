@@ -20,3 +20,26 @@ The classes we need for are all in WPILib and these are **` Compressor `** (look
 If you look at the classes, they all require a **` PneumaticsModuleType `**, this is our PCM. FRC only supports REV and CTRE control hubs. These hubs are plugged into the roboRio.
 
 **`   NOTE: Even though the classes have their "int module" parameter defaulted to 0, just put it in for clarity.   `**
+
+## Sample Code
+**Initializing Objects**
+
+```
+compressor = new Compressor(0, PneumaticsModuleType.CTREPCM);
+doubleSolenoid = new DoubleSolenoid(0,  PneumaticsModuleType.CTREPCM, 0, 1);
+```
+
+**Moving Pistons**
+```
+doubleSolenoid.set(DoubleSolenoid.Value.kForward); // Extends
+doubleSolenoid.set(DoubleSolenoid.Value.kReverse); // Retracts
+doubleSolenoid.set(DoubleSolenoid.Value.kOff); // Turns Off
+```
+
+**Getting Data**
+```
+SmartDashboard.putNumber("Pressure PSI", compressor.getPressure());
+SmartDashboard.putBoolean("Pressure Status", compressor.getPressureSwitchValue());
+SmartDashboard.putNumber("Pressure Current Drawn", compressor.getCurrent());
+SmartDashboard.putString("Double Solenoid Status", doubleSolenoid.get());
+```
