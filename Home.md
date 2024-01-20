@@ -20,4 +20,5 @@ This wiki is dedicated to this teaching basic programming concepts and FRC progr
 
 [Java and Coding Basics](https://github.com/Tigears4470/TigearsIntro/wiki/Java)<br/>
 [WPILib and FRC Programming](https://github.com/Tigears4470/TigearsIntro/wiki/WPILib)
+  + [Pneuamtic](https://github.com/Tigears4470/TigearsIntro/wiki/Pneumatic)
 
